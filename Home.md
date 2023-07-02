@@ -5,6 +5,11 @@ Here, I will continue to analyze our "Food delivery service" using the same data
 
 I will place the solution for each task in individual .txt files
 ***
+
+**↓↓↓** **Let's put all the graphs from the data study on one dashboard** **↓↓↓** 
+
+[Analysis of the delivery service indicators - part 2](http://redash.public.karpov.courses/public/dashboards/XrXTbJSSl3lPnW0seovcFud1785EHdOamIovBC88?org_slug=default) 
+***
 ### Case Study 1
 
 Let's start with revenue, the most general indicator that shows how much revenue our service generates.
