@@ -21,7 +21,7 @@ For each day in the table, calculate the following indicators:
 
 [2]   [Total Revenue](http://redash.public.karpov.courses/embed/query/21669/visualization/33050?api_key=eeZTdjeyOz9wWzWrm5fwXWmTWeNno6cjyanqiYYV&)
 
-The solution can be found in this 
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-part2/blob/main/Daily%20Revenue%20Dynamics.txt)
 
 ***
 ### Case Study 2
@@ -44,7 +44,7 @@ For each day in the tables _orders_ and _user_actions_ calculate the following i
 
 [1-3] [ARPU, ARRPU and AOV by Date](http://redash.public.karpov.courses/embed/query/21704/visualization/33107?api_key=kyea4u2aDZ4m3OozbR9dPX3R7RuS8zIIfeJLpWvA&)
 
-The solution can be found in this 
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-part2/blob/main/ARPU%2C%20ARRPU%20and%20AOV%20by%20Date.txt)
 
 ***
 ### Case Study 3
@@ -63,7 +63,7 @@ Using the _orders_ and _user_actions_ tables, calculate the following for each d
 ***
 
 
-The solution can be found in this
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-part2/blob/main/Runing%20ARPU%2C%20ARRPU%20and%20AOV%20by%20Date.txt)
 
 ***
 ### Case Study 4
@@ -82,7 +82,7 @@ While calculating I will consider the data from August 26, 2022 to September 8, 
 
 [1-3] [ARPU, ARPPU and AOV by Weekday](http://redash.public.karpov.courses/embed/query/21818/visualization/33302?api_key=nXBy5icIRNhF6IqioiEBUQM2p96VDpQX11TXED7X&)
 
-The solution can be found in this
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-part2/blob/main/ARPU%2C%20ARPPU%20and%20AOV%20by%20Weekday.txt)
 
 ***
 ### Case Study 5
@@ -100,7 +100,7 @@ For each day in the orders and user_actions tables, calculate the following indi
 
 [Revenue from New Users](http://redash.public.karpov.courses/embed/query/21846/visualization/33348?api_key=vsTHxz8L0Rywv0s6XDQ2Lffvgm3Uc3DXBHTXBced&)
 
-The solution can be found in this
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-part2/blob/main/Revenue%20from%20New%20Users.txt)
 
 ***
 ### Case Study 6
@@ -118,7 +118,7 @@ Combine items whose rounded share of revenue is less than 0.5% into a common gro
 
 [Revenue by Products](http://redash.public.karpov.courses/embed/query/21915/visualization/33458?api_key=TKo8fo9Juzuiap5koT7l1Umad9ODKfB5wNfjN1ng&)
 
-The solution can be found in this
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-part2/blob/main/Revenue%20by%20Products.txt)
 
 ***
 ### Case Study 7
@@ -152,5 +152,5 @@ _We also know that in August 2022 it cost us 140 rubles to assemble an order, at
 
 [Total Gross Profit and Total Gross Profit Ratio](http://redash.public.karpov.courses/embed/query/21938/visualization/33524?api_key=5sSZB3njOJc7DEn0ORmoaxCBBuieHsnFFrmJ8tyo&)
 
-The solution can be found in this
+The solution can be found in this [file](https://github.com/IharSkalaban/Analysis-of-Food-Delivery-Service-part2/blob/main/Revenue%2C%20Costs%20and%20Gross%20Profit.txt)
 
